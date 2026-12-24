@@ -148,8 +148,8 @@ span {
 .hero-section {
     background-image: url("hero_image.jpg");
     background-size: cover;
-    background-position: center;
-    height: clamp(200px,30vw,450px);
+    background-position: center top;
+    height: 350px;
     display: flex;
     justify-content: center;
     align-items: flex-end;
@@ -254,37 +254,15 @@ ul a {
 
 /* Tablet */
 @media (max-width: 900px) {
-    .nav-search {
-        order: 1;
-        flex-basis: 100%;
-    }
-
-    .panel-deals {
-        display: none;
-    }
-
-    .shop-section {
-        grid-template-columns: repeat(2,1fr);
-    }
-
-    .foot-panel2 {
-        grid-template-columns: repeat(2,auto);
+    .hero-section {
+        height: auto;
+        aspect-ratio: 5 / 2;
     }
 }
 
 /* Mobile */
 @media (max-width: 500px) {
-    .nav-address,.nav-return {
+    .hero-msg {
         display: none;
     }
-
-    .shop-section {
-        grid-template-columns: 1fr;
-    }
-
-    .hero-msg {
-        width: 95%;
-        margin-bottom: 8px;
-    }
 }
-
