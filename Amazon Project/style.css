@@ -254,15 +254,38 @@ ul a {
 
 /* Tablet */
 @media (max-width: 900px) {
-    .hero-section {
-        height: auto;
-        aspect-ratio: 5 / 2;
+    .nav-search {
+        order: 1;
+        flex-basis: 100%;
+    }
+
+    .panel-deals {
+        display: none;
+    }
+
+    .shop-section {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .foot-panel2 {
+        grid-template-columns: repeat(2,auto);
     }
 }
 
 /* Mobile */
 @media (max-width: 500px) {
-    .hero-msg {
+    .nav-address,.nav-return {
         display: none;
     }
+
+    .shop-section {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-msg {
+        width: 95%;
+        margin-bottom: 8px;
+    }
 }
+
+
